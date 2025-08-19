@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card product-card shadow-sm border-0">
+                <!-- Product image -->
+                <div class="card-image" style="height:300px; overflow:hidden;">
+                    <img src="{{ product.image }}" class="w-100 h-100" style="object-fit:cover;" alt="{{ product.name }}">
+                </div>
+
+                <div class="card-body text-center">
+                    <h3 class="card-title">{{ product.name }}</h3>
+                    <p class="card-text text-muted">₹ {{ product.price }}</p>
+
+                    <div class="d-flex justify-content-center gap-2 mt-3">
+                        {% if product.id %}
+                        <span class="wishlist-heart {% if product.in_wishlist %}added{% endif %}">
+                            <a href="{% url 'add_to_wishlist' product.id %}">&#10084;</a>
+                        </span>
+                        {% endif %}
+                        <a href="{% url 'delivery_detail' product.id %}" class="btn btn-primary">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container py-5 text-center">
+  <div class="card shadow p-5">
+    <h2 class="text-success fw-bold">🎉 Order Successful!</h2>
+    <p class="mt-3">Thank you for your purchase of <b>{{ product.name }}</b>.</p>
+    <p>We’ll deliver it to you shortly 🚚</p>
+
+    <a href="/" class="btn btn-warning mt-4 px-4 rounded-pill">Back to Home</a>
+  </div>
+</div>
+{% endblock %}

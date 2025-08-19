@@ -1,0 +1,55 @@
+{% load static %}
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar sticky-top p-0" style="background-color:#f1c2a0; padding-bottom: 0;">
+    <div class="container flex-column align-items-stretch">
+
+      <!-- First Row: Brand + Menu + Icons -->
+      <div class="d-flex align-items-center justify-content-between" style="color: black;">
+        <!-- Brand -->
+        <a class="navbar-brand d-flex align-items-center m-0" href="{% url 'home' %}">
+          <img src="{% static 'images/logo.png' %}" alt="Cherii Bakery" height="100" style="padding-top: 10px;">
+        </a>
+
+        <!-- Menu -->
+        <ul class="nav fw-bold d-none d-lg-flex">
+          <li class="nav-item">
+            <a class="nav-link" href="{% url 'home' %}">HOME</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="{% url 'about' %}">ABOUT US</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="{% url 'product_list' %}">OUR PRODUCTS</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="{% url 'blog' %}">BLOG</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="{% url 'contact' %}">CONTACT US</a>
+          </li>
+        </ul>
+
+        <!-- Icons -->
+        <div class="d-flex align-items-center" style="font-size: 30px; gap: 20px;">
+          <a href="{% url 'wishlist' %}" class="me-2"><i class='bx bx-heart'></i></a>
+          <a href="#" class="me-2"><i class='bx bx-bell'></i></a>
+          <a href="#" class="me-2"><i class='bx bx-cart-alt'></i></a>
+        </div>
+      </div>
+
+      <!-- Second Row: Search (center) + Login (right) -->
+      <div class="d-flex align-items-center" style="margin-bottom: 10px;">
+        <!-- Center search -->
+        <div class="flex-grow-1 d-flex justify-content-center">
+          <form style="max-width:500px; width:100%;">
+            <input type="search" class="form-control search-input" placeholder=" &#128269; SEARCH HERE">
+          </form>
+        </div>
+        <!-- Right login -->
+        <div class="ms-3">
+          <a href="{% url 'login' %}" class="btn btn-warning rounded-pill fw-bold px-4">LOGIN</a>
+        </div>
+      </div>
+
+    </div>
+  </nav>

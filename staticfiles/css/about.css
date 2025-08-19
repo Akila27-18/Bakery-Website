@@ -1,0 +1,84 @@
+
+/* Container */
+.about-us-page {
+    font-family: 'League Spartan', sans-serif;
+    background-color: #FFF8F0; /* Cream white background */
+    font-size: 2rem; 
+}
+
+/* Section Headings */
+.about-us-page .section-title {
+    color: #D99A6C; /* Warm brown-orange */
+    font-weight: 700;
+    font-size: 50px;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+/* Subheadings */
+.about-subtitle {
+    font-size: 40px;
+    color: #F3E5AB;
+    margin-bottom: 15px;
+}
+
+/* Paragraphs */
+.about-us-page p {
+    font-size: 30px;
+    color: #333;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+}
+
+/* What We Believe In */
+#why-choose-us h5 {
+    color: #D99A6C;
+    font-weight: bold;
+    font-size: 1.25rem; /* ~20px */
+}
+
+#why-choose-us p {
+    font-size: 1rem; /* ~16px */
+}
+
+#why-choose-us .icon-circle i {
+    color: #FFF8F0; /* cream-white */
+    font-size: 28px;
+}
+
+#why-choose-us .border {
+    height: auto; /* let it adjust naturally */
+    min-height: 260px; /* fallback for balance */
+    border-color: #f5d7b8 !important;
+}
+
+/* Images */
+.about-us-page img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Meet the Bakery Banner */
+.about-us-page .bg-warning {
+    background-color: #F3E5AB !important; /* Soft yellow-beige */
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.about-us-page .bg-warning p {
+    margin-bottom: 0;
+    color: #333;
+    font-size: 1.125rem; /* ~18px */
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .about-us-page .section-title {
+        font-size: 1.75rem; /* ~28px on small screens */
+    }
+    .about-us-page p {
+        font-size: 1rem; /* shrink paragraph */
+    }
+}

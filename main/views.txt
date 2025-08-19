@@ -1,0 +1,70 @@
+# ------------------------
+# CATEGORY & PRODUCTS
+# ------------------------
+CATEGORY_IMAGES = {
+    "cakes": "/static/images/cake.png",
+    "pastries": "/static/images/pastries.png",
+    "sweets": "/static/images/sweet.png",
+    "gift-box": "/static/images/faq.png",
+    "savouries": "/static/images/mixture.png",
+    "breads": "/static/images/muffins.png",
+    "cookies-biscuits": "/static/images/cococookies.png",
+    "cream-roll": "/static/images/khakhar.png",
+    "muffins-fruit-cake": "/static/images/muffins.png",
+    "chips": "/static/images/Murukku.png",
+    "chocolates": "/static/images/pastries.png",
+    "rusk": "/static/images/Namak.png",
+}
+
+
+category_products = {
+    "cakes": [
+        {"name": "Chocolate Cake", "price": 450, "image": "/static/images/cake.png"},
+        {"name": "Vanilla Cake", "price": 400, "image": "/static/images/cake.png"},
+        {"name": "Strawberry Cake", "price": 480, "image": "/static/images/cake.png"},
+    ],
+    "pastries": [
+        {"name": "Black Forest Pastry", "price": 120, "image": "/static/images/pastries.png"},
+        {"name": "Red Velvet Pastry", "price": 150, "image": "/static/images/pastries.png"},
+    ],
+    "sweets": [
+        {"name": "Rasgulla", "price": 250, "image": "/static/images/sweet.png"},
+        {"name": "Gulab Jamun", "price": 220, "image": "/static/images/sweet.png"},
+    ],
+    "gift-box": [
+        {"name": "Assorted Sweets Box", "price": 600, "image": "/static/images/faq.png"},
+        {"name": "Dry Fruit Box", "price": 800, "image": "/static/images/faq.png"},
+    ],
+    "savouries": [
+        {"name": "Mixture", "price": 120, "image": "/static/images/mixture.png"},
+        {"name": "Murukku", "price": 90, "image": "/static/images/Murukku.png"},
+    ],
+    "breads": [
+        {"name": "Fresh Bread Loaf", "price": 60, "image": "/static/images/muffins.png"},
+        {"name": "Whole Wheat Bread", "price": 70, "image": "/static/images/muffins.png"},
+    ],
+    "cookies-biscuits": [
+        {"name": "Butter Cookies", "price": 150, "image": "/static/images/cococookies.png"},
+        {"name": "Chocolate Chip Cookies", "price": 180, "image": "/static/images/cococookies.png"},
+    ],
+    "cream-roll": [
+        {"name": "Vanilla Cream Roll", "price": 90, "image": "/static/images/khakhar.png"},
+        {"name": "Chocolate Cream Roll", "price": 100, "image": "/static/images/khakhar.png"},
+    ],
+    "muffins-fruit-cake": [
+        {"name": "Blueberry Muffin", "price": 60, "image": "/static/images/muffins.png"},
+        {"name": "Fruit Cake Slice", "price": 80, "image": "/static/images/muffins.png"},
+    ],
+    "chips": [
+        {"name": "Potato Chips", "price": 50, "image": "/static/images/Murukku.png"},
+        {"name": "Banana Chips", "price": 60, "image": "/static/images/Murukku.png"},
+    ],
+    "chocolates": [
+        {"name": "Milk Chocolate", "price": 120, "image": "/static/images/pastries.png"},
+        {"name": "Dark Chocolate", "price": 150, "image": "/static/images/pastries.png"},
+    ],
+    "rusk": [
+        {"name": "Crispy Rusk", "price": 90, "image": "/static/images/Namak.png"},
+        {"name": "Elaichi Rusk", "price": 100, "image": "/static/images/Namak.png"},
+    ],
+}

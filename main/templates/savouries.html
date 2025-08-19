@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="container py-5">
+  <h2 class="text-center fw-bold mb-4">🥟 Our Savouries</h2>
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+    {% for savoury in savouries %}
+    <div class="col">
+      <div class="card h-100 shadow-sm border-0 rounded-4">
+        <img src="{{ savoury.image.url }}" class="card-img-top rounded-top-4" alt="{{ savoury.name }}">
+        <div class="card-body text-center">
+          <h5 class="card-title fw-bold">{{ savoury.name }}</h5>
+          <p class="card-text text-muted">{{ savoury.description|truncatechars:80 }}</p>
+          <p class="fw-bold">₹ {{ savoury.price }}</p>
+          <a href="#" class="btn btn-warning rounded-pill px-4 fw-bold">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+    {% empty %}
+    <p class="text-center text-muted">No savouries available at the moment.</p>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}
